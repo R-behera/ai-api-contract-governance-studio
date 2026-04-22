@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "",
+    "nameWithOwner": "microsoft/typespec",
+    "stargazerCount": 5699,
+    "updatedAt": "2026-04-22T17:45:54Z",
+    "url": "https://github.com/microsoft/typespec"
+  },
+  "issues": [
+    {
+      "number": 10454,
+      "title": "Emitter query parameter is not saved when using pre-populated samples",
+      "url": "https://github.com/microsoft/typespec/issues/10454"
+    },
+    {
+      "number": 10445,
+      "title": "Do Not Initialize the additionalBinaryDataProperties field for XML Deserialization",
+      "url": "https://github.com/microsoft/typespec/issues/10445"
+    },
+    {
+      "number": 10437,
+      "title": "Add Support For MultiService Clients with No Client Decorator",
+      "url": "https://github.com/microsoft/typespec/issues/10437"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 10456,
+      "title": "Add support for sub exports in bundler/playground",
+      "url": "https://github.com/microsoft/typespec/pull/10456"
+    },
+    {
+      "number": 10455,
+      "title": "Retain emitter query param when a playground sample is selected",
+      "url": "https://github.com/microsoft/typespec/pull/10455"
+    },
+    {
+      "number": 10453,
+      "title": "Add packageExtensions workaround for @vscode/extension-telemetry missing deps",
+      "url": "https://github.com/microsoft/typespec/pull/10453"
+    }
+  ]
+}
